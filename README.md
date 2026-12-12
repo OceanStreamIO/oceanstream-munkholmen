@@ -1,8 +1,10 @@
-# OceanStream Edge deployment at Munkholmen Ocean Observatory – EK80, ADCP and CTD, Trondheim Fjord, 10–14 April 2026
+# OceanStream at Munkholmen Observatory, April 2026
 
 Processing code, configuration and data products for the echosounder deployment on the SINTEF OceanLab Munkholmen buoy in Trondheim Fjord, 10–14 April 2026.
 
 A Simrad EK80 WBT Mini (38 and 200 kHz) pinged from the buoy's moonpool for 3.5 days while the buoy's own Nortek Signature100 ADCP and Sea-Bird SBE19plus CTD recorded currents and water properties. The raw echosounder data were first processed on the edge device that collected them, an NVIDIA Jetson Orin NX with 16 GB of memory, using [echopype](https://github.com/OSOceanAcoustics/echopype) and the [OceanStream](https://github.com/OceanStreamIO/oceanstream-cli) batch pipeline. The products here come from a second run of the same pipeline on the Prefect worker of the OceanStream Denoise Lab, on the [EDITO DataLab](https://datalab.dive.edito.eu), made the way the lab runs it: reading the raw files from the Azure file share they were uploaded to, and writing every product to object storage.
+
+<img width="3006" height="1834" alt="munkholmen-edge-to-cloud" src="https://github.com/user-attachments/assets/4ff5556c-69b9-40ab-bb3b-9e884ddad1f0" />
 
 ## Contents
 
