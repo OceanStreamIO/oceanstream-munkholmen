@@ -1,0 +1,67 @@
+{
+  "position": [
+    10.3722,
+    63.4575
+  ],
+  "position_kind": "nominal mooring position; no GNSS track",
+  "start": "2026-04-10T11:29:00Z",
+  "end": "2026-04-14T00:25:00Z",
+  "pings": 287748,
+  "days": [
+    {
+      "date": "2026-04-10",
+      "pings": 85485,
+      "pause_minutes": 144.56,
+      "outage_minutes": 34.45,
+      "outages": 16
+    },
+    {
+      "date": "2026-04-11",
+      "pings": 66032,
+      "pause_minutes": 358.84,
+      "outage_minutes": 0.0,
+      "outages": 0
+    },
+    {
+      "date": "2026-04-12",
+      "pings": 68365,
+      "pause_minutes": 315.99,
+      "outage_minutes": 0.0,
+      "outages": 0
+    },
+    {
+      "date": "2026-04-13",
+      "pings": 66914,
+      "pause_minutes": 289.15,
+      "outage_minutes": 19.5,
+      "outages": 8
+    },
+    {
+      "date": "2026-04-14",
+      "pings": 952,
+      "pause_minutes": 4.79,
+      "outage_minutes": 0.0,
+      "outages": 0
+    }
+  ],
+  "gaps": {
+    "pause": {
+      "count": 5037,
+      "seconds": 66799.22,
+      "min_seconds": 6.03,
+      "max_seconds": 26.03
+    },
+    "outage": {
+      "count": 24,
+      "seconds": 3236.94,
+      "min_seconds": 39.01,
+      "max_seconds": 397.04
+    }
+  },
+  "sources": [
+    "outputs/ek80/ek80_recording_gaps.csv",
+    "stac/YYYY-MM-DD/item.json",
+    "metadata/zenodo.json"
+  ],
+  "scope": "Gap durations are intervals between adjacent pings, as defined in the repository table; not an independent uptime estimate."
+}

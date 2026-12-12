@@ -2,6 +2,18 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+node_modules/
+dist/
+site/public/
+site/includes/munkholmen-diagram.ejs
+.postdoc*/
+
+# What the story's scripts make, but for the PDF, and working notes
+output/*
+!output/pdf/
+docs/blog/source-review.md
+docs/blog/oceanlab-source-notes.md
+site/vendor/
 
 # Bulk data products, distributed with the published dataset (checksums in outputs/MANIFEST.csv)
 outputs/**/*.zarr.zip

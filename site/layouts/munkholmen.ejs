@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e39">
+  <meta name="description" content="In April 2026 an echosounder recorded for three and a half days from the SINTEF OceanLab buoy off Trondheim. What it heard by day and by night, what went wrong, and the open data.">
+  <title>Listening beneath Munkholmen · OceanStream</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='20' fill='%23102e39'/%3E%3Cpath d='M6 21q7-12 14 0t14 0M6 28q7-12 14 0t14 0' stroke='%23f1c66b' fill='none' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/site/styles.css">
+  <script type="module" src="/site/story.js"></script>
+</head>
+<body>
+  <a class="skip" href="#intro">Skip to the story</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="OceanStream, back to top"><svg viewBox="0 0 40 26" aria-hidden="true"><path d="M1 8Q10-4 20 8T39 8M1 19Q10 7 20 19T39 19"/></svg>OceanStream<span>Field notes</span></a>
+    <nav aria-label="Main navigation"><a href="#place">The place</a><a href="#echoes">The echoes</a><a href="#processing">The processing</a><a class="nav-download" href="assets/listening-beneath-munkholmen.pdf">Read the PDF <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="top">
+    <%- page.content.replace('<!-- architecture-svg -->', await include('munkholmen-diagram')) %>
+  </main>
+  <footer><div><a class="brand" href="#top">OceanStream</a><p>Digital Solutions for Automated Monitoring<br>of Seaweed Farm Operations</p></div><div><p>Pine View Software AS · SINTEF Ocean AS<br>Co-funded by Akershus fylkeskommune<br>EK80 loan: NTNU · Cloud: EDITO DataLab</p><p>Built with PostDoc, echopype and OceanStream.<br><a href="article.html#sources-and-credits">Sources and credits</a> · <a href="assets/data/asset-manifest.json">Asset provenance</a></p></div><span class="footer-date">Field notes · October 2026<br>Updated 12 December 2026</span></footer>
+  <dialog id="photo-dialog" aria-labelledby="photo-caption"><button id="close-photo" aria-label="Close photograph">Close ×</button><img id="large-photo" alt=""><p id="photo-caption"></p></dialog>
+  <noscript><p class="noscript">The story text, photographs and initial echograms are available without JavaScript. Enable JavaScript for the map and interactive comparisons, or <a href="article.html">read the article</a>.</p></noscript>
+</body>
+</html>

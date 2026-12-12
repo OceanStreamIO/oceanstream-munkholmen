@@ -6,12 +6,18 @@ A Simrad EK80 WBT Mini (38 and 200 kHz) pinged from the buoy's moonpool for 3.5 
 
 ## Contents
 
+The story of the deployment is [Listening beneath Munkholmen](https://library.oceanstream.io/oceanlab-storymap/),
+a story map, also as [an article](docs/blog/listening-beneath-munkholmen.md) and
+[a PDF](output/pdf/listening-beneath-munkholmen.pdf). [site/README.md](site/README.md)
+says how the site is built.
+
 | Path | What it holds |
 |---|---|
 | `outputs/` | The small data products, and `MANIFEST.csv` with checksums for every product file |
 | `processing/` | The scripts and configuration that produced them |
 | `metadata/` | The dataset description, the dataset record metadata, and the water properties used for calibration |
 | `stac/` | The STAC catalogue of the products in the bucket, with absolute links so it opens from a clone |
+| `site/` | The story map, built with [PostDoc](https://postdoc.dev) |
 | `docs/` | The documentation, as Markdown pages ready for a MkDocs site: getting the data, the products, the processing, the Denoise Lab, the software, and the technical report for the project. Start at `docs/index.md` |
 | `requirements.txt` | Package versions used for the run |
 
@@ -179,6 +185,6 @@ This deployment is work package 2 of *Digital Solutions for Automated Monitoring
 
 ## Licence and credits
 
-The code is released under the MIT licence (see `LICENSE`). The data products in `outputs/` and in the bucket are released under CC0 1.0.
+The code is released under the MIT licence (see `LICENSE`). The data products in `outputs/` and in the bucket are released under CC0 1.0. The photographs in `site/assets/photos/` are under neither licence: ask before reusing them.
 
 The EK80 WBT Mini was loaned by NTNU. The ADCP and CTD data come from the SINTEF OceanLab Munkholmen observatory. Built on [echopype](https://github.com/OSOceanAcoustics/echopype).

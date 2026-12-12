@@ -1,0 +1,176 @@
+{
+  "source_sha256": {
+    "adcp/munkholmen_adcp_currents_5min.nc": "c46024779e4e1879f9628455a79c1cba4be31611ca7f81ec7a33dd72879d8eb1",
+    "ctd/munkholmen_ctd_1min.csv": "9654e99e7fc98ec048a177adfe1778ab0c12d146cc5b60e01f1c7b6fbfd16e2d"
+  },
+  "method": "Summaries of the published products; original invalid values retained; sidelobe_contaminated cells excluded. No added velocity QC or gap filling.",
+  "adcp": {
+    "profiles": 834,
+    "start_utc": "2026-04-10T11:33:07",
+    "end_utc": "2026-04-13T14:58:09",
+    "gaps": [
+      {
+        "before": "2026-04-10T18:58:09",
+        "after": "2026-04-10T21:02:54"
+      },
+      {
+        "before": "2026-04-11T18:58:07",
+        "after": "2026-04-11T21:02:54"
+      },
+      {
+        "before": "2026-04-12T18:58:07",
+        "after": "2026-04-12T21:02:54"
+      }
+    ],
+    "cells": [
+      {
+        "depth_m": 4.162557363510132,
+        "sidelobe_excluded": false,
+        "valid_profiles": 743,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.07689603418111801,
+        "p95_speed_m_s": 0.16472090780735016
+      },
+      {
+        "depth_m": 9.162557363510132,
+        "sidelobe_excluded": false,
+        "valid_profiles": 805,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.07872103154659271,
+        "p95_speed_m_s": 0.16839240491390228
+      },
+      {
+        "depth_m": 14.162557363510132,
+        "sidelobe_excluded": false,
+        "valid_profiles": 702,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.07413837313652039,
+        "p95_speed_m_s": 0.18654154241085052
+      },
+      {
+        "depth_m": 19.162557363510132,
+        "sidelobe_excluded": false,
+        "valid_profiles": 411,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.1594521850347519,
+        "p95_speed_m_s": 0.27813124656677246
+      },
+      {
+        "depth_m": 24.162557363510132,
+        "sidelobe_excluded": false,
+        "valid_profiles": 833,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.059363290667533875,
+        "p95_speed_m_s": 0.1281183511018753
+      },
+      {
+        "depth_m": 29.162557363510132,
+        "sidelobe_excluded": false,
+        "valid_profiles": 751,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.04827007278800011,
+        "p95_speed_m_s": 0.10933845490217209
+      },
+      {
+        "depth_m": 34.16255736351013,
+        "sidelobe_excluded": false,
+        "valid_profiles": 716,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.04056473821401596,
+        "p95_speed_m_s": 0.09741663187742233
+      },
+      {
+        "depth_m": 39.16255736351013,
+        "sidelobe_excluded": false,
+        "valid_profiles": 0,
+        "total_profiles": 834,
+        "median_speed_m_s": null,
+        "p95_speed_m_s": null
+      },
+      {
+        "depth_m": 44.16255736351013,
+        "sidelobe_excluded": false,
+        "valid_profiles": 831,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.0191049724817276,
+        "p95_speed_m_s": 0.05572223663330078
+      },
+      {
+        "depth_m": 49.16255736351013,
+        "sidelobe_excluded": false,
+        "valid_profiles": 720,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.03466266021132469,
+        "p95_speed_m_s": 0.07653822749853134
+      },
+      {
+        "depth_m": 54.16255736351013,
+        "sidelobe_excluded": false,
+        "valid_profiles": 627,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.052009616047143936,
+        "p95_speed_m_s": 0.10595372319221497
+      },
+      {
+        "depth_m": 59.16255736351013,
+        "sidelobe_excluded": false,
+        "valid_profiles": 0,
+        "total_profiles": 834,
+        "median_speed_m_s": null,
+        "p95_speed_m_s": null
+      },
+      {
+        "depth_m": 64.16255736351013,
+        "sidelobe_excluded": false,
+        "valid_profiles": 827,
+        "total_profiles": 834,
+        "median_speed_m_s": 0.019235385581851006,
+        "p95_speed_m_s": 0.04988185688853264
+      },
+      {
+        "depth_m": 69.16255736351013,
+        "sidelobe_excluded": true,
+        "valid_profiles": 0,
+        "total_profiles": 834,
+        "median_speed_m_s": null,
+        "p95_speed_m_s": null
+      },
+      {
+        "depth_m": 74.16255736351013,
+        "sidelobe_excluded": true,
+        "valid_profiles": 0,
+        "total_profiles": 834,
+        "median_speed_m_s": null,
+        "p95_speed_m_s": null
+      }
+    ]
+  },
+  "ctd": {
+    "rows": 268,
+    "start_utc": "2026-04-13T06:22:00+00:00",
+    "end_utc": "2026-04-13T10:49:00+00:00",
+    "values": {
+      "salinity_PSU": {
+        "min": 28.49877,
+        "max": 29.05443,
+        "mean_of_minute_means": 28.770771902985075,
+        "first": 29.02279,
+        "last": 28.5406
+      },
+      "temperature_degC": {
+        "min": 6.95772,
+        "max": 7.03406,
+        "mean_of_minute_means": 6.991600447761194,
+        "first": 7.00982,
+        "last": 7.03406
+      },
+      "pressure_dbar": {
+        "min": 1.10846,
+        "max": 1.13329,
+        "mean_of_minute_means": 1.1188201865671643,
+        "first": 1.11245,
+        "last": 1.13329
+      }
+    }
+  }
+}

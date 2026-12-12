@@ -1,0 +1,26 @@
+{
+  "source": "outputs/adcp/munkholmen_adcp_currents_5min.nc",
+  "source_sha256": "c46024779e4e1879f9628455a79c1cba4be31611ca7f81ec7a33dd72879d8eb1",
+  "start_utc": "2026-04-10T11:33:07",
+  "end_utc": "2026-04-13T14:58:09",
+  "method": "Per-cell median eastward velocity, requiring finite eastward and northward components and excluding instrument-flagged sidelobe cells; no gap filling or additional velocity QC.",
+  "arrow_encoding": "Equal-size groups of curved streamlines indicate westward direction only. Labels give the median westward component, not median total horizontal speed. Streamline shapes and placement are illustrative.",
+  "cells": [
+    {
+      "depth_m": 24.162557363510132,
+      "valid_profiles": 833,
+      "total_profiles": 834,
+      "median_east_velocity_m_s": -0.039000000804662704,
+      "median_north_velocity_m_s": 0.0010000000474974513,
+      "median_horizontal_speed_m_s": 0.059363290667533875
+    },
+    {
+      "depth_m": 44.16255736351013,
+      "valid_profiles": 831,
+      "total_profiles": 834,
+      "median_east_velocity_m_s": -0.007000000216066837,
+      "median_north_velocity_m_s": -0.0010000000474974513,
+      "median_horizontal_speed_m_s": 0.0191049724817276
+    }
+  ]
+}

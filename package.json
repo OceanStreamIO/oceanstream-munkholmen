@@ -1,0 +1,41 @@
+{
+  "name": "oceanstream-munkholmen",
+  "version": "1.0.0",
+  "description": "Processing code, configuration and data products for the echosounder deployment on the SINTEF OceanLab Munkholmen buoy in Trondheim Fjord, 10\u201314 April 2026.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "prepare:site": "node processing/story/prepare-site.mjs",
+    "predev": "npm run prepare:site",
+    "dev": "postdoc run",
+    "start": "npm run dev",
+    "prebuild": "npm run prepare:site",
+    "build": "postdoc build",
+    "preview": "postdoc preview",
+    "test": "node --test test/*.test.mjs",
+    "refresh:basemap": "node processing/story/refresh-basemap.mjs",
+    "export:docs": "npm run prepare:site && node processing/story/export-docs.mjs",
+    "deploy": "sh processing/story/deploy.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OceanStreamIO/oceanstream-munkholmen.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/OceanStreamIO/oceanstream-munkholmen/issues"
+  },
+  "homepage": "https://github.com/OceanStreamIO/oceanstream-munkholmen#readme",
+  "dependencies": {
+    "postdoc": "^1.1.1"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

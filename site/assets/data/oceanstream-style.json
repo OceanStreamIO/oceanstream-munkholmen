@@ -1,0 +1,1241 @@
+{
+  "version": 8,
+  "name": "OceanStream Basemap",
+  "glyphs": "https://protomaps.github.io/basemaps-assets/fonts/{fontstack}/{range}.pbf",
+  "sources": {
+    "bathy_global": {
+      "type": "raster",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/bathy_global-c7843c1c44a4.pmtiles",
+      "tileSize": 256,
+      "attribution": "<a href=\"https://www.gebco.net\">GEBCO</a>"
+    },
+    "bathy_eu": {
+      "type": "raster",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/bathy_eu-5192675725c3.pmtiles",
+      "tileSize": 256,
+      "attribution": "<a href=\"https://emodnet.ec.europa.eu/en/bathymetry\">EMODnet Bathymetry</a>"
+    },
+    "bathy_hr": {
+      "type": "raster",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/bathy_hr-37ce81ea5ff1.pmtiles",
+      "tileSize": 256,
+      "attribution": "<a href=\"https://emodnet.ec.europa.eu/en/bathymetry\">EMODnet Bathymetry</a>"
+    },
+    "land_relief": {
+      "type": "raster",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/land_relief-0b358b90db42.pmtiles",
+      "tileSize": 256,
+      "attribution": "Copernicus DEM &copy; DLR e.V., &copy; Airbus Defence and Space GmbH"
+    },
+    "land_relief_eu": {
+      "type": "raster",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/land_relief_eu-f9118c40d151.pmtiles",
+      "tileSize": 256,
+      "attribution": "Copernicus DEM &copy; DLR e.V., &copy; Airbus Defence and Space GmbH"
+    },
+    "depth_zones": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/depth_zones-3f76d45b6fad.pmtiles",
+      "attribution": "<a href=\"https://www.gebco.net\">GEBCO</a>"
+    },
+    "depth_zones_eu": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/depth_zones_eu-f156baf7d882.pmtiles",
+      "attribution": "<a href=\"https://emodnet.ec.europa.eu/en/bathymetry\">EMODnet Bathymetry</a>"
+    },
+    "depth_zones_hr": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/depth_zones_hr-de649682344a.pmtiles",
+      "attribution": "<a href=\"https://emodnet.ec.europa.eu/en/bathymetry\">EMODnet Bathymetry</a>"
+    },
+    "depth_contours": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/depth_contours-14ac83cdc21a.pmtiles",
+      "attribution": "<a href=\"https://www.gebco.net\">GEBCO</a>"
+    },
+    "land_base": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/land_base-a8c5aa19d886.pmtiles",
+      "attribution": "<a href=\"https://www.naturalearthdata.com\">Natural Earth</a>, &copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors (ODbL)"
+    },
+    "sea_mask": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/sea_mask-17f5cadb2651.pmtiles",
+      "attribution": "<a href=\"https://www.naturalearthdata.com\">Natural Earth</a>, &copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors (ODbL)"
+    },
+    "lakes": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/lakes-83e5b119380d.pmtiles",
+      "attribution": "<a href=\"https://www.hydrosheds.org/products/hydrolakes\">HydroLAKES</a> (HydroSHEDS, CC BY 4.0)"
+    },
+    "boundaries": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/boundaries-b5ea1ce1aec3.pmtiles",
+      "attribution": "<a href=\"https://www.naturalearthdata.com\">Natural Earth</a>, <a href=\"https://www.geoboundaries.org\">geoBoundaries</a> (CC BY 4.0), &copy; <a href=\"https://www.kartverket.no\">Kartverket</a> (CC BY 4.0)"
+    },
+    "places": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/places-bb5ecb53a8a1.pmtiles",
+      "attribution": "&copy; <a href=\"https://www.kartverket.no\">Kartverket</a> (CC BY 4.0), <a href=\"https://www.geonames.org\">GeoNames</a> (CC BY 4.0)"
+    },
+    "lake_relief": {
+      "type": "raster",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/lake_relief-12bb829ef9e4.pmtiles",
+      "tileSize": 256,
+      "attribution": "<a href=\"https://www.gebco.net\">GEBCO</a>"
+    },
+    "lake_relief_coastal": {
+      "type": "raster",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/lake_relief_coastal-ef9c03524cb0.pmtiles",
+      "tileSize": 256,
+      "attribution": "<a href=\"https://www.gebco.net\">GEBCO</a>"
+    },
+    "ocean_labels": {
+      "type": "vector",
+      "url": "pmtiles://https://basemap.oceanstream.io/tiles/v/ocean_labels-ac427be69226.pmtiles",
+      "attribution": "<a href=\"https://www.naturalearthdata.com\">Natural Earth</a>, <a href=\"https://www.ngdc.noaa.gov/gazetteer/\">GEBCO Gazetteer of Undersea Feature Names</a> (IHO-IOC SCUFN)"
+    },
+    "esri_ocean_ref": {
+      "type": "raster",
+      "tiles": [
+        "https://services.arcgisonline.com/arcgis/rest/services/Ocean/World_Ocean_Reference/MapServer/tile/{z}/{y}/{x}"
+      ],
+      "tileSize": 256,
+      "maxzoom": 13,
+      "attribution": "Labels &copy; <a href=\"https://www.esri.com\">Esri</a>"
+    },
+    "esri_place_ref": {
+      "type": "raster",
+      "tiles": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}"
+      ],
+      "tileSize": 256,
+      "maxzoom": 16,
+      "attribution": "Labels &copy; <a href=\"https://www.esri.com\">Esri</a>, HERE, Garmin, &copy; OpenStreetMap contributors"
+    },
+    "esri_imagery": {
+      "type": "raster",
+      "tiles": [
+        "https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+      ],
+      "tileSize": 256,
+      "maxzoom": 19,
+      "attribution": "Imagery &copy; <a href=\"https://www.esri.com\">Esri</a>, Maxar, Earthstar Geographics"
+    },
+    "satellite": {
+      "type": "raster",
+      "tiles": [
+        "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2024_3857/default/GoogleMapsCompatible/{z}/{y}/{x}.jpg"
+      ],
+      "tileSize": 256,
+      "maxzoom": 14,
+      "attribution": "<a href=\"https://s2maps.eu\">Sentinel-2 cloudless</a> by <a href=\"https://eox.at\">EOX</a> (modified Copernicus Sentinel data)"
+    }
+  },
+  "layers": [
+    {
+      "id": "ocean-base",
+      "type": "background",
+      "paint": {
+        "background-color": "#bfe4f0"
+      }
+    },
+    {
+      "id": "land-fill",
+      "type": "fill",
+      "source": "land_base",
+      "source-layer": "land",
+      "paint": {
+        "fill-color": "#d2d8d5",
+        "fill-opacity": 0.6
+      }
+    },
+    {
+      "id": "land-relief",
+      "type": "raster",
+      "source": "land_relief",
+      "paint": {
+        "raster-opacity": 0.6
+      }
+    },
+    {
+      "id": "land-relief-eu",
+      "type": "raster",
+      "source": "land_relief_eu",
+      "paint": {
+        "raster-opacity": 0.6
+      }
+    },
+    {
+      "id": "satellite-land",
+      "type": "raster",
+      "source": "satellite",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "raster-opacity": 1,
+        "raster-saturation": -0.1
+      }
+    },
+    {
+      "id": "satellite-esri",
+      "type": "raster",
+      "source": "esri_imagery",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "raster-opacity": 1
+      }
+    },
+    {
+      "id": "sea-mask",
+      "type": "fill",
+      "source": "sea_mask",
+      "source-layer": "sea",
+      "paint": {
+        "fill-color": "#bfe4f0",
+        "fill-opacity": 1
+      }
+    },
+    {
+      "id": "bathy-global",
+      "type": "raster",
+      "source": "bathy_global",
+      "paint": {
+        "raster-opacity": 1
+      }
+    },
+    {
+      "id": "bathy-eu",
+      "type": "raster",
+      "source": "bathy_eu",
+      "paint": {
+        "raster-opacity": 1
+      }
+    },
+    {
+      "id": "bathy-hr",
+      "type": "raster",
+      "source": "bathy_hr",
+      "paint": {
+        "raster-opacity": 1
+      }
+    },
+    {
+      "id": "depth-zones",
+      "type": "fill",
+      "source": "depth_zones",
+      "source-layer": "depth_zones",
+      "filter": [
+        "<",
+        [
+          "to-number",
+          [
+            "get",
+            "min_depth"
+          ]
+        ],
+        0
+      ],
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "to-number",
+            [
+              "get",
+              "min_depth"
+            ]
+          ],
+          "#165974",
+          -8000,
+          "#3c97bc",
+          -6000,
+          "#4ea7cd",
+          -5000,
+          "#5eb2da",
+          -4000,
+          "#70bce4",
+          -3000,
+          "#78c4ea",
+          -2000,
+          "#7ec8ee",
+          -1500,
+          "#80caf0",
+          -1000,
+          "#89cef0",
+          -500,
+          "#99d6f0",
+          -200,
+          "#a1daf0",
+          -100,
+          "#b1dff0",
+          -75,
+          "#b7e0f0",
+          -50,
+          "#b8e0f0",
+          -40,
+          "#b9e1f0",
+          -30,
+          "#bae1f0",
+          -20,
+          "#bce2f0",
+          -15,
+          "#bce2f0",
+          -10,
+          "#bde3f0",
+          -5,
+          "#bee3f0",
+          -2,
+          "#bee3f0"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "depth-zones-eu",
+      "type": "fill",
+      "source": "depth_zones_eu",
+      "source-layer": "depth_zones_eu",
+      "minzoom": 6,
+      "filter": [
+        "<",
+        [
+          "to-number",
+          [
+            "get",
+            "min_depth"
+          ]
+        ],
+        0
+      ],
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "to-number",
+            [
+              "get",
+              "min_depth"
+            ]
+          ],
+          "#165974",
+          -8000,
+          "#3c97bc",
+          -6000,
+          "#4ea7cd",
+          -5000,
+          "#5eb2da",
+          -4000,
+          "#70bce4",
+          -3000,
+          "#78c4ea",
+          -2000,
+          "#7ec8ee",
+          -1500,
+          "#80caf0",
+          -1000,
+          "#89cef0",
+          -500,
+          "#99d6f0",
+          -200,
+          "#a1daf0",
+          -100,
+          "#b1dff0",
+          -75,
+          "#b7e0f0",
+          -50,
+          "#b8e0f0",
+          -40,
+          "#b9e1f0",
+          -30,
+          "#bae1f0",
+          -20,
+          "#bce2f0",
+          -15,
+          "#bce2f0",
+          -10,
+          "#bde3f0",
+          -5,
+          "#bee3f0",
+          -2,
+          "#bee3f0"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "depth-zones-hr",
+      "type": "fill",
+      "source": "depth_zones_hr",
+      "source-layer": "depth_zones_hr",
+      "minzoom": 10,
+      "filter": [
+        "<",
+        [
+          "to-number",
+          [
+            "get",
+            "min_depth"
+          ]
+        ],
+        0
+      ],
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "to-number",
+            [
+              "get",
+              "min_depth"
+            ]
+          ],
+          "#165974",
+          -8000,
+          "#3c97bc",
+          -6000,
+          "#4ea7cd",
+          -5000,
+          "#5eb2da",
+          -4000,
+          "#70bce4",
+          -3000,
+          "#78c4ea",
+          -2000,
+          "#7ec8ee",
+          -1500,
+          "#80caf0",
+          -1000,
+          "#89cef0",
+          -500,
+          "#99d6f0",
+          -200,
+          "#a1daf0",
+          -100,
+          "#b1dff0",
+          -75,
+          "#b7e0f0",
+          -50,
+          "#b8e0f0",
+          -40,
+          "#b9e1f0",
+          -30,
+          "#bae1f0",
+          -20,
+          "#bce2f0",
+          -15,
+          "#bce2f0",
+          -10,
+          "#bde3f0",
+          -5,
+          "#bee3f0",
+          -2,
+          "#bee3f0"
+        ],
+        "fill-opacity": 0
+      }
+    },
+    {
+      "id": "coastline-line",
+      "type": "line",
+      "source": "land_base",
+      "source-layer": "coastline",
+      "paint": {
+        "line-color": "#8fa89a",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          3,
+          0.3,
+          6,
+          0.6,
+          10,
+          1,
+          14,
+          1.4
+        ],
+        "line-opacity": 0.6
+      }
+    },
+    {
+      "id": "lake-fill",
+      "type": "fill",
+      "source": "lakes",
+      "source-layer": "lakes",
+      "filter": [
+        ">",
+        [
+          "to-number",
+          [
+            "get",
+            "elev_m"
+          ]
+        ],
+        5
+      ],
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "to-number",
+            [
+              "get",
+              "depth_avg"
+            ]
+          ],
+          "#d8ecf7",
+          2,
+          "#cbe4f4",
+          5,
+          "#bcdcf0",
+          10,
+          "#a9d2ec",
+          20,
+          "#95c6e6",
+          50,
+          "#7fb7de",
+          100,
+          "#6aa8d6",
+          200,
+          "#5697cb",
+          500,
+          "#3f7fb8",
+          1000,
+          "#306ca2"
+        ],
+        "fill-opacity": 1
+      }
+    },
+    {
+      "id": "lake-fill-coastal",
+      "type": "fill",
+      "source": "lakes",
+      "source-layer": "lakes",
+      "filter": [
+        "<=",
+        [
+          "to-number",
+          [
+            "get",
+            "elev_m"
+          ]
+        ],
+        5
+      ],
+      "paint": {
+        "fill-color": [
+          "step",
+          [
+            "*",
+            -1,
+            [
+              "to-number",
+              [
+                "get",
+                "depth_avg"
+              ]
+            ]
+          ],
+          "#165974",
+          -8000,
+          "#3c97bc",
+          -6000,
+          "#4ea7cd",
+          -5000,
+          "#5eb2da",
+          -4000,
+          "#70bce4",
+          -3000,
+          "#78c4ea",
+          -2000,
+          "#7ec8ee",
+          -1500,
+          "#80caf0",
+          -1000,
+          "#89cef0",
+          -500,
+          "#99d6f0",
+          -200,
+          "#a1daf0",
+          -100,
+          "#b1dff0",
+          -75,
+          "#b7e0f0",
+          -50,
+          "#b8e0f0",
+          -40,
+          "#b9e1f0",
+          -30,
+          "#bae1f0",
+          -20,
+          "#bce2f0",
+          -15,
+          "#bce2f0",
+          -10,
+          "#bde3f0",
+          -5,
+          "#bee3f0",
+          -2,
+          "#bee3f0"
+        ],
+        "fill-opacity": 1
+      }
+    },
+    {
+      "id": "lake-relief",
+      "type": "raster",
+      "source": "lake_relief",
+      "paint": {
+        "raster-opacity": 1
+      }
+    },
+    {
+      "id": "lake-relief-coastal",
+      "type": "raster",
+      "source": "lake_relief_coastal",
+      "paint": {
+        "raster-opacity": 1
+      }
+    },
+    {
+      "id": "lake-outline",
+      "type": "line",
+      "source": "lakes",
+      "source-layer": "lakes",
+      "paint": {
+        "line-color": "#7aa7c7",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          4,
+          0.3,
+          8,
+          0.6,
+          12,
+          1
+        ],
+        "line-opacity": 1
+      }
+    },
+    {
+      "id": "country-borders",
+      "type": "line",
+      "source": "boundaries",
+      "source-layer": "countries",
+      "minzoom": 2,
+      "paint": {
+        "line-color": "#95a3b3",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          2,
+          0.4,
+          6,
+          0.7,
+          11,
+          1.1
+        ],
+        "line-opacity": 0.7
+      }
+    },
+    {
+      "id": "depth-contours-major",
+      "type": "line",
+      "source": "depth_contours",
+      "source-layer": "depth_contours",
+      "minzoom": 2,
+      "filter": [
+        "all",
+        [
+          "<",
+          [
+            "get",
+            "depth"
+          ],
+          0
+        ],
+        [
+          "==",
+          [
+            "%",
+            [
+              "get",
+              "depth"
+            ],
+            1000
+          ],
+          0
+        ]
+      ],
+      "paint": {
+        "line-color": "#4878a8",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          2,
+          0.4,
+          4,
+          0.7,
+          8,
+          1.2,
+          10,
+          1.6
+        ],
+        "line-opacity": 1
+      }
+    },
+    {
+      "id": "depth-contours-minor",
+      "type": "line",
+      "source": "depth_contours",
+      "source-layer": "depth_contours",
+      "minzoom": 4,
+      "filter": [
+        "all",
+        [
+          "<",
+          [
+            "get",
+            "depth"
+          ],
+          0
+        ],
+        [
+          "==",
+          [
+            "%",
+            [
+              "get",
+              "depth"
+            ],
+            500
+          ],
+          0
+        ],
+        [
+          "!=",
+          [
+            "%",
+            [
+              "get",
+              "depth"
+            ],
+            1000
+          ],
+          0
+        ]
+      ],
+      "paint": {
+        "line-color": "#4878a8",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          3,
+          0.3,
+          6,
+          0.6,
+          10,
+          1
+        ],
+        "line-dasharray": [
+          6,
+          3
+        ],
+        "line-opacity": 1
+      }
+    },
+    {
+      "id": "depth-contours-shelf",
+      "type": "line",
+      "source": "depth_contours",
+      "source-layer": "depth_contours",
+      "minzoom": 5,
+      "filter": [
+        "all",
+        [
+          "<",
+          [
+            "get",
+            "depth"
+          ],
+          0
+        ],
+        [
+          ">",
+          [
+            "get",
+            "depth"
+          ],
+          -2000
+        ],
+        [
+          "any",
+          [
+            "all",
+            [
+              "==",
+              [
+                "%",
+                [
+                  "get",
+                  "depth"
+                ],
+                200
+              ],
+              0
+            ],
+            [
+              "!=",
+              [
+                "%",
+                [
+                  "get",
+                  "depth"
+                ],
+                500
+              ],
+              0
+            ]
+          ],
+          [
+            "==",
+            [
+              "get",
+              "depth"
+            ],
+            -50
+          ],
+          [
+            "==",
+            [
+              "get",
+              "depth"
+            ],
+            -100
+          ]
+        ]
+      ],
+      "paint": {
+        "line-color": "#4878a8",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          3,
+          0.2,
+          5,
+          0.4,
+          7,
+          0.7,
+          10,
+          1
+        ],
+        "line-dasharray": [
+          3,
+          3
+        ],
+        "line-opacity": 1
+      }
+    },
+    {
+      "id": "depth-contours-shallow",
+      "type": "line",
+      "source": "depth_contours",
+      "source-layer": "depth_contours",
+      "minzoom": 6,
+      "filter": [
+        "all",
+        [
+          "<",
+          [
+            "get",
+            "depth"
+          ],
+          0
+        ],
+        [
+          ">",
+          [
+            "get",
+            "depth"
+          ],
+          -200
+        ],
+        [
+          "!=",
+          [
+            "%",
+            [
+              "get",
+              "depth"
+            ],
+            200
+          ],
+          0
+        ],
+        [
+          "!=",
+          [
+            "%",
+            [
+              "get",
+              "depth"
+            ],
+            500
+          ],
+          0
+        ],
+        [
+          "!=",
+          [
+            "%",
+            [
+              "get",
+              "depth"
+            ],
+            1000
+          ],
+          0
+        ]
+      ],
+      "paint": {
+        "line-color": "#4878a8",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          6,
+          0.2,
+          7,
+          0.4,
+          9,
+          0.6,
+          10,
+          0.8
+        ],
+        "line-dasharray": [
+          2,
+          2
+        ],
+        "line-opacity": 1
+      }
+    },
+    {
+      "id": "depth-labels",
+      "type": "symbol",
+      "source": "depth_contours",
+      "source-layer": "depth_contours",
+      "minzoom": 3,
+      "filter": [
+        "all",
+        [
+          "<",
+          [
+            "get",
+            "depth"
+          ],
+          0
+        ],
+        [
+          "==",
+          [
+            "%",
+            [
+              "get",
+              "depth"
+            ],
+            500
+          ],
+          0
+        ]
+      ],
+      "layout": {
+        "symbol-placement": "line",
+        "text-field": [
+          "concat",
+          [
+            "to-string",
+            [
+              "abs",
+              [
+                "get",
+                "depth"
+              ]
+            ]
+          ],
+          " m"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          3,
+          9,
+          5,
+          11,
+          8,
+          13,
+          10,
+          15
+        ],
+        "text-font": [
+          "Noto Sans Medium"
+        ],
+        "text-max-angle": 30,
+        "text-padding": 40
+      },
+      "paint": {
+        "text-color": "#1a3a6c",
+        "text-halo-color": "rgba(180, 210, 240, 0.8)",
+        "text-halo-width": 1.5,
+        "text-opacity": 1
+      }
+    },
+    {
+      "id": "ocean-labels",
+      "type": "symbol",
+      "source": "ocean_labels",
+      "source-layer": "ocean_labels",
+      "minzoom": 1,
+      "layout": {
+        "text-field": [
+          "get",
+          "name"
+        ],
+        "text-font": [
+          "Noto Sans Italic"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          2,
+          11,
+          6,
+          13,
+          10,
+          15
+        ],
+        "text-max-width": 8,
+        "visibility": "none"
+      },
+      "paint": {
+        "text-color": "#2c5c80",
+        "text-halo-color": "rgba(255, 255, 255, 0.85)",
+        "text-halo-width": 1.2,
+        "text-opacity": 1
+      }
+    },
+    {
+      "id": "lake-labels",
+      "type": "symbol",
+      "source": "land_base",
+      "source-layer": "lakes",
+      "minzoom": 4,
+      "layout": {
+        "text-field": [
+          "get",
+          "name"
+        ],
+        "text-font": [
+          "Noto Sans Italic"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          4,
+          10,
+          8,
+          12,
+          11,
+          14
+        ],
+        "text-max-width": 8,
+        "visibility": "none"
+      },
+      "paint": {
+        "text-color": "#2c5c80",
+        "text-halo-color": "rgba(255, 255, 255, 0.85)",
+        "text-halo-width": 1.2,
+        "text-opacity": 1
+      }
+    },
+    {
+      "id": "city-labels",
+      "type": "symbol",
+      "source": "land_base",
+      "source-layer": "cities",
+      "minzoom": 4,
+      "filter": [
+        "<=",
+        [
+          "to-number",
+          [
+            "get",
+            "scalerank"
+          ]
+        ],
+        7
+      ],
+      "layout": {
+        "text-field": [
+          "get",
+          "name"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          4,
+          10,
+          8,
+          12,
+          11,
+          13
+        ],
+        "text-offset": [
+          0,
+          0.6
+        ],
+        "text-anchor": "top",
+        "visibility": "none"
+      },
+      "paint": {
+        "text-color": "#4a5560",
+        "text-halo-color": "rgba(255, 255, 255, 0.85)",
+        "text-halo-width": 1.2,
+        "text-opacity": 1
+      }
+    },
+    {
+      "id": "place-names-no",
+      "type": "symbol",
+      "source": "places",
+      "source-layer": "places",
+      "minzoom": 6,
+      "layout": {
+        "text-field": [
+          "get",
+          "name"
+        ],
+        "text-font": [
+          "Noto Sans Regular"
+        ],
+        "text-size": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "get",
+            "rank"
+          ],
+          6,
+          12,
+          8.5,
+          14,
+          12.7,
+          21
+        ],
+        "text-padding": 5,
+        "symbol-sort-key": [
+          "-",
+          20,
+          [
+            "get",
+            "rank"
+          ]
+        ]
+      },
+      "paint": {
+        "text-color": "#2f3944",
+        "text-halo-color": "rgba(255, 255, 255, 0.92)",
+        "text-halo-width": 1.5,
+        "text-opacity": 1
+      }
+    },
+    {
+      "id": "esri-ocean-labels",
+      "type": "raster",
+      "source": "esri_ocean_ref",
+      "paint": {
+        "raster-opacity": 0.85,
+        "raster-brightness-max": 0.75
+      }
+    },
+    {
+      "id": "esri-place-labels",
+      "type": "raster",
+      "source": "esri_place_ref",
+      "layout": {
+        "visibility": "none"
+      },
+      "paint": {
+        "raster-opacity": 1,
+        "raster-brightness-max": 0.7
+      }
+    }
+  ],
+  "metadata": {
+    "oceanstream:generated-by": "scripts/export-style.py",
+    "oceanstream:viewer": "https://project-oceanstream-basemap.lab.dive.edito.eu/",
+    "oceanstream:archive-manifest": "https://basemap.oceanstream.io/tiles/versions.json",
+    "oceanstream:manifest-generated": "2026-10-25T16:08:24Z"
+  }
+}

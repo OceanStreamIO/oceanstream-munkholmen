@@ -1,0 +1,199 @@
+[
+  {
+    "file": "assets/photos/IMG_8352.jpg",
+    "source": "munkholment_photos/IMG_8352.tiff",
+    "source_sha256": "0ac5df0b2759725aa560c1d243823315d5aebdbd8db635ec45045e397bf3fe09",
+    "sha256": "be1a62b66881fdaea4d064aefc6b2f43c3a308727c73e9894abe745018e118df",
+    "caption": "On the water in Trondheim, from the project photo archive.",
+    "credit": "Project photos supplied by OceanStream; individual photographer unspecified",
+    "rights": "Supplied for this article; no separate public reuse licence asserted",
+    "transform": "EXIF orientation, RGB, maximum 2000 px, JPEG quality 87; no retouching"
+  },
+  {
+    "file": "assets/photos/IMG_8360.jpg",
+    "source": "munkholment_photos/IMG_8360.tiff",
+    "source_sha256": "f28696572927a5c17f93fbaef9c47e93499b6309644a3a675796f45325dcd468",
+    "sha256": "f433987e0bbd0a6db1601f84b6f796e05e35c71b09fadc43ad8a1f6f6b82dc6e",
+    "caption": "The SINTEF OceanLab Munkholmen buoy in Trondheim Fjord.",
+    "credit": "Project photos supplied by OceanStream; individual photographer unspecified",
+    "rights": "Supplied for this article; no separate public reuse licence asserted",
+    "transform": "EXIF orientation, RGB, maximum 2000 px, JPEG quality 87; no retouching"
+  },
+  {
+    "file": "assets/photos/IMG_8365.jpg",
+    "source": "munkholment_photos/IMG_8365.tiff",
+    "source_sha256": "7260705b5cbbfb7975b4af8d4090403c79176718825a693e61df845917ff057e",
+    "sha256": "d1ebc3b160eba9b25df649a83bf14b375e1fc66339318612b380045f3630019c",
+    "caption": "Moving the transducer assembly inside the buoy, before the moonpool installation.",
+    "credit": "Project photos supplied by OceanStream; individual photographer unspecified",
+    "rights": "Supplied for this article; no separate public reuse licence asserted",
+    "transform": "EXIF orientation, RGB, maximum 2000 px, JPEG quality 87; no retouching"
+  },
+  {
+    "file": "assets/photos/IMG_8370.jpg",
+    "source": "munkholment_photos/IMG_8370.tiff",
+    "source_sha256": "91b72779ef80bd10d6aeba65048a44d704afef55aa1b81b3819ee8e65b644438",
+    "sha256": "6c98011abc3537fcfd6277e4325d2dbadefbfed8f04f2dfb5eb8291caad8cf84",
+    "caption": "Ralph from SINTEF installing the transducer in the Munkholmen buoy's moonpool.",
+    "credit": "Project photos supplied by OceanStream; individual photographer unspecified",
+    "rights": "Supplied for this article; no separate public reuse licence asserted",
+    "transform": "EXIF orientation, RGB, maximum 2000 px, JPEG quality 87; no retouching",
+    "caption_source": "Identity and activity confirmed by the project owner on 9 October 2026."
+  },
+  {
+    "file": "assets/photos/IMG_8377.jpg",
+    "source": "munkholment_photos/IMG_8377.tiff",
+    "source_sha256": "81667a1c903fe8bb365c64e9c1036d1c390c72bb85e89898d74cd99295f16667",
+    "sha256": "a136325ef4fff10b13611aef7ce8a7c98e991049f923c5e23ed4210f4c45b9e1",
+    "caption": "Checking the instrument cabinet aboard the buoy.",
+    "credit": "Project photos supplied by OceanStream; individual photographer unspecified",
+    "rights": "Supplied for this article; no separate public reuse licence asserted",
+    "transform": "EXIF orientation, RGB, maximum 2000 px, JPEG quality 87; no retouching"
+  },
+  {
+    "file": "assets/photos/IMG_8382.jpg",
+    "source": "munkholment_photos/IMG_8382.tiff",
+    "source_sha256": "3564bcc6b67dd41ad4107ebab5d056e04a619de1a569d4a076955bd588bf5a69",
+    "sha256": "38f9d5de4d286bf1b9f6335d3bafb3486b68e0da559242d3990fc3da1f20e4b3",
+    "caption": "Electronics and cabling inside the instrument cabinet.",
+    "credit": "Project photos supplied by OceanStream; individual photographer unspecified",
+    "rights": "Supplied for this article; no separate public reuse licence asserted",
+    "transform": "EXIF orientation, RGB, maximum 2000 px, JPEG quality 87; no retouching"
+  },
+  {
+    "file": "assets/echograms/2026-04-10-38-raw.png",
+    "source": "https://oceanstream-bucket.s3.waw3-1.cloudferro.com/munkholmen/products/2026-04-10/raw/2026-04-10--short_pulse--ek500_WBT-Mini-274022-7-ES38-18|200-18CR_ES-38-kHz--thumb.png",
+    "sha256": "f4e8370fd8bb783fbc7f4408407ed4bb7f3a677e9960c419b2df08ba3ad17b45",
+    "licence": "CC0 1.0",
+    "catalogue": "stac/2026-04-10/item.json",
+    "transform": "None"
+  },
+  {
+    "file": "assets/echograms/2026-04-10-38-mvbs.png",
+    "source": "https://oceanstream-bucket.s3.waw3-1.cloudferro.com/munkholmen/products/2026-04-10/mvbs/2026-04-10--short_pulse--mvbs--ek500_WBT-Mini-274022-7-ES38-18|200-18CR_ES-38-kHz--thumb.png",
+    "sha256": "d7ed7cbd2f84d8dc26452e45b90f5d77b6a15a4551ba8369b17db920875495c7",
+    "licence": "CC0 1.0",
+    "catalogue": "stac/2026-04-10/item.json",
+    "transform": "None"
+  },
+  {
+    "file": "assets/echograms/2026-04-10-200-raw.png",
+    "source": "https://oceanstream-bucket.s3.waw3-1.cloudferro.com/munkholmen/products/2026-04-10/raw/2026-04-10--short_pulse--ek500_WBT-Mini-274022-8-ES38-18|200-18CR_ES-200-kHz--thumb.png",
+    "sha256": "153001f28bb365a545d6d3fb5c09d27cf2ab2e3725e68a04ba7f1c3dc705bfe5",
+    "licence": "CC0 1.0",
+    "catalogue": "stac/2026-04-10/item.json",
+    "transform": "None"
+  },
+  {
+    "file": "assets/echograms/2026-04-10-200-mvbs.png",
+    "source": "https://oceanstream-bucket.s3.waw3-1.cloudferro.com/munkholmen/products/2026-04-10/mvbs/2026-04-10--short_pulse--mvbs--ek500_WBT-Mini-274022-8-ES38-18|200-18CR_ES-200-kHz--thumb.png",
+    "sha256": "8fa5820bee7f1399ec603ffc12002ab53ed8f8be22491c56962488107c7c2c97",
+    "licence": "CC0 1.0",
+    "catalogue": "stac/2026-04-10/item.json",
+    "transform": "None"
+  },
+  {
+    "file": "assets/echograms/2026-04-13-38-raw.png",
+    "source": "https://oceanstream-bucket.s3.waw3-1.cloudferro.com/munkholmen/products/2026-04-13/raw/2026-04-13--short_pulse--ek500_WBT-Mini-274022-7-ES38-18|200-18CR_ES-38-kHz--thumb.png",
+    "sha256": "d528d523e50e8655afb6e6bc4c9b379b64ee8f516660a5122dd4e86ae469f332",
+    "licence": "CC0 1.0",
+    "catalogue": "stac/2026-04-13/item.json",
+    "transform": "None"
+  },
+  {
+    "file": "assets/echograms/2026-04-13-38-mvbs.png",
+    "source": "https://oceanstream-bucket.s3.waw3-1.cloudferro.com/munkholmen/products/2026-04-13/mvbs/2026-04-13--short_pulse--mvbs--ek500_WBT-Mini-274022-7-ES38-18|200-18CR_ES-38-kHz--thumb.png",
+    "sha256": "c280ac8023a9d4a6c9632854d9af49dd5e72e719e1659619023ac1cac069fedd",
+    "licence": "CC0 1.0",
+    "catalogue": "stac/2026-04-13/item.json",
+    "transform": "None"
+  },
+  {
+    "file": "assets/echograms/2026-04-13-200-raw.png",
+    "source": "https://oceanstream-bucket.s3.waw3-1.cloudferro.com/munkholmen/products/2026-04-13/raw/2026-04-13--short_pulse--ek500_WBT-Mini-274022-8-ES38-18|200-18CR_ES-200-kHz--thumb.png",
+    "sha256": "b7661b7e9b1554a8d7d549af70183068b248622524e7305e5e3a4fc96edbfd16",
+    "licence": "CC0 1.0",
+    "catalogue": "stac/2026-04-13/item.json",
+    "transform": "None"
+  },
+  {
+    "file": "assets/echograms/2026-04-13-200-mvbs.png",
+    "source": "https://oceanstream-bucket.s3.waw3-1.cloudferro.com/munkholmen/products/2026-04-13/mvbs/2026-04-13--short_pulse--mvbs--ek500_WBT-Mini-274022-8-ES38-18|200-18CR_ES-200-kHz--thumb.png",
+    "sha256": "17fb6cc16360024c0efc3db4246cf2e0c79af77d3f89e2a702267b89833f0a4e",
+    "licence": "CC0 1.0",
+    "catalogue": "stac/2026-04-13/item.json",
+    "transform": "None"
+  },
+  {
+    "file": "assets/sensors/adcp-currents.png",
+    "source": "outputs/adcp/munkholmen_adcp_currents_5min.nc",
+    "source_sha256": "c46024779e4e1879f9628455a79c1cba4be31611ca7f81ec7a33dd72879d8eb1",
+    "sha256": "687e6f1d2b900ff0dcb560074f730694fd6d1edb9c9ee0b8a0bbf044536856e3",
+    "credit": "SINTEF OceanLab data; OceanStream figure",
+    "rights": "CC0 1.0",
+    "transform": "processing/story/analyze_sensors.py; no gap filling; ADCP requires both horizontal components and excludes flagged seabed sidelobes"
+  },
+  {
+    "file": "assets/sensors/ctd-water-properties.png",
+    "source": "outputs/ctd/munkholmen_ctd_1min.csv",
+    "source_sha256": "9654e99e7fc98ec048a177adfe1778ab0c12d146cc5b60e01f1c7b6fbfd16e2d",
+    "sha256": "7a83750ca8daf7b0d9f736f34c6a67678bf4a15b4dce54cd9946a5ff3cb02718",
+    "credit": "SINTEF OceanLab data; OceanStream figure",
+    "rights": "CC0 1.0",
+    "transform": "processing/story/analyze_sensors.py; no gap filling; ADCP requires both horizontal components and excludes flagged seabed sidelobes"
+  },
+  {
+    "file": "assets/illustrations/munkholmen-edge-to-cloud-editable.svg",
+    "source": "docs/blog/illustrations/oceanstream-platform-reference.svg",
+    "source_sha256": "b31cb73889b9dc7b623da9d7160ab8759de6e14b7ffff38f031553fe2e2ae376",
+    "sha256": "d80d225ae272d447041aa10c07d918d3cd49a7e3bbc61616fa0aa8981eca2f2f",
+    "credit": "OceanStream; adapted from the website platform SVG",
+    "rights": "Existing OceanStream artwork; no separate public reuse licence asserted",
+    "transform": "processing/story/create_architecture_illustration.py; direct SVG adaptation with original Gill Sans labels; PNG rendered with rsvg-convert",
+    "caption": "Munkholmen buoy, EK80 and Signature100 beams, Syslogic edge and cloud processing. Current arrows show observed median east-west velocity components; fish and plankton are illustrative.",
+    "supporting_sources": [
+      "https://www.nortekgroup.com/products/signature100",
+      "metadata/dataset_README.md",
+      "assets/data/illustration-currents.json"
+    ]
+  },
+  {
+    "file": "assets/illustrations/munkholmen-edge-to-cloud.png",
+    "source": "docs/blog/illustrations/oceanstream-platform-reference.svg",
+    "source_sha256": "b31cb73889b9dc7b623da9d7160ab8759de6e14b7ffff38f031553fe2e2ae376",
+    "sha256": "1c36db82722719f453670cc159c80b47d6167d37e7c8829cec286e0183ffc661",
+    "credit": "OceanStream; adapted from the website platform SVG",
+    "rights": "Existing OceanStream artwork; no separate public reuse licence asserted",
+    "transform": "processing/story/create_architecture_illustration.py; direct SVG adaptation with original Gill Sans labels; PNG rendered with rsvg-convert",
+    "caption": "Munkholmen buoy, EK80 and Signature100 beams, Syslogic edge and cloud processing. Current arrows show observed median east-west velocity components; fish and plankton are illustrative.",
+    "supporting_sources": [
+      "https://www.nortekgroup.com/products/signature100",
+      "metadata/dataset_README.md",
+      "assets/data/illustration-currents.json"
+    ]
+  },
+  {
+    "file": "assets/illustrations/munkholmen-edge-to-cloud.svg",
+    "source": "docs/blog/illustrations/oceanstream-platform-reference.svg",
+    "source_sha256": "b31cb73889b9dc7b623da9d7160ab8759de6e14b7ffff38f031553fe2e2ae376",
+    "sha256": "569e18aebfcf318f2226d6eab5a9f90be6a420867be20cc1ea9b886427852a06",
+    "credit": "OceanStream; adapted from the website platform SVG",
+    "rights": "Existing OceanStream artwork; no separate public reuse licence asserted",
+    "transform": "processing/story/create_architecture_illustration.py; direct SVG adaptation with original Gill Sans labels; PNG rendered with rsvg-convert",
+    "caption": "Munkholmen buoy, EK80 and Signature100 beams, Syslogic edge and cloud processing. Current arrows show observed median east-west velocity components; fish and plankton are illustrative.",
+    "supporting_sources": [
+      "https://www.nortekgroup.com/products/signature100",
+      "metadata/dataset_README.md",
+      "assets/data/illustration-currents.json"
+    ]
+  },
+  {
+    "file": "assets/data/illustration-currents.json",
+    "source": "outputs/adcp/munkholmen_adcp_currents_5min.nc",
+    "source_sha256": "c46024779e4e1879f9628455a79c1cba4be31611ca7f81ec7a33dd72879d8eb1",
+    "sha256": "53250e898bf370156a6cf66fb73d4984bc5023498aefe6295886f8ba795ccffb",
+    "credit": "SINTEF OceanLab data; OceanStream summary",
+    "rights": "CC0 1.0",
+    "transform": "Per-cell median eastward velocity, requiring finite eastward and northward components and excluding instrument-flagged sidelobe cells; no gap filling or additional velocity QC."
+  }
+]
