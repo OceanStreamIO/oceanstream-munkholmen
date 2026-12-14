@@ -94,10 +94,5 @@ The first survey from a fixed platform in a shallow fjord drove changes in ocean
 | KPI sheet and commercialisation plan (work package 5) | PVS, pending |
 
 ## 6. Open points
-
-- The authors and contributors of the dataset record, and the Zenodo deposit with its DOI.
-- A release of oceanstream on PyPI that includes the changes made for this dataset, and the open-source release of the Denoise Lab.
-- A reference-sphere calibration before the next deployment, and the EK80 environment settings set to measured values.
 - The source of the 200 kHz interference and of the 0–12 m band; the ADCP's own 70–120 kHz echosounder record may help.
 - The per-minute pause in logging.
-- The dataset's use as a benchmark in work package 4, and the transfer of the method to the sonar on the uncrewed surface vessel in work package 3.
